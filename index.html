@@ -1,301 +1,67 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Francisco Neto | Portfólio</title>
-  <link rel="stylesheet" href="css/estilo.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfólio de Francisco Neto. Engenharia de Dados, Analytics Engineering e Business Intelligence com Python, SQL e Microsoft Fabric.">
+<meta name="theme-color" content="#0b1020">
+<title>Francisco Neto | Data & Analytics</title>
+<link rel="stylesheet" href="css/estilo.css">
+<script src="js/script.js" defer></script>
 </head>
 <body>
-
-  <!-- =============================================
-       MENU DE NAVEGAÇÃO FIXO (sempre visível no topo)
-       ============================================= -->
-  <header class="navbar">
-    <div class="nav-container">
-      <span class="nav-logo">Francisco Neto</span>
-
-      <!-- Botão hambúrguer (visível apenas em telas pequenas) -->
-      <button class="hamburger" id="btnHamburger" aria-label="Abrir menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-
-      <!-- Links de navegação com âncoras -->
-      <nav class="nav-links" id="navLinks">
-        <a href="#sobre"    class="nav-link">Sobre mim</a>
-        <a href="#formacao" class="nav-link">Formação</a>
-        <a href="#portfolio" class="nav-link">Portfólio</a>
-        <a href="#contato"  class="nav-link">Contato</a>
-
-        <!-- Botão de alternância de tema claro/escuro -->
-        <button class="btn-tema" id="btnTema" aria-label="Alternar tema">🌙 Tema Escuro</button>
-      </nav>
-    </div>
-  </header>
-
-  <!-- =============================================
-       SEÇÃO 1 – SOBRE MIM
-       ============================================= -->
-  <section id="sobre" class="secao">
-    <div class="container">
-      <h2 class="secao-titulo">Sobre mim</h2>
-
-      <div class="sobre-grid">
-        <!-- Avatar com iniciais (substitui foto, pode ser trocado por <img>) -->
-        <img src="assets/perfil.jpg" alt="Francisco Neto" class="avatar-foto" />
-
-        <div class="sobre-texto">
-          <p>
-            Sou <strong>Francisco Neto</strong>, tenho 23 anos e moro em Barra Mansa/RJ.
-            Atuo com <strong>Business Intelligence</strong> no ecossistema Microsoft,
-            desenvolvendo dashboards, integrações de dados e soluções que apoiam a
-            tomada de decisão.
-          </p>
-          <p>
-            Minha trajetória na área começou por iniciativa própria. Aprendi estudando,
-            desenvolvendo projetos e colocando a mão na massa, sempre buscando
-            transformar dados em informações úteis.
-          </p>
-          <p>
-            Atualmente, tenho direcionado meus estudos e projetos para
-            <strong>Engenharia de Dados</strong> no ecossistema Microsoft, trabalhando
-            com integração de ambientes, implementação de segurança e construção de
-            plataformas de dados escaláveis. Estou em transição para a área de
-            Engenharia de Dados, com foco em pipelines, arquiteturas modernas e
-            processamento de dados em larga escala. Também estou em processo de
-            certificação <strong>DP-600</strong>.
-          </p>
-          <p>
-            Fora do trabalho, gosto de explorar dados relacionados ao clima e ao meio
-            ambiente. Como projeto pessoal, desenvolvi uma solução para monitoramento
-            de dados climáticos de Volta Redonda, unindo curiosidade, tecnologia e
-            análise de dados.
-          </p>
-
-          <!-- Lista rápida de informações -->
-          <ul class="info-lista">
-            <li>📍 Volta Redonda – RJ</li>
-            <li>🎓 Cursando ADS – UNINTER</li>
-            <li>📜 Certificação DP-600 em andamento</li>
-            <li>🌐 GitHub: <a href="https://github.com/FranciscoPNeto" target="_blank">FranciscoPNeto</a></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- =============================================
-       SEÇÃO 2 – FORMAÇÃO
-       ============================================= -->
-  <section id="formacao" class="secao secao-alt">
-    <div class="container">
-      <h2 class="secao-titulo">Formação</h2>
-
-      <!-- Formação educacional -->
-      <h3 class="sub-titulo">Formação Educacional</h3>
-      <div class="card-lista">
-
-        <div class="card">
-          <div class="card-icon">🎓</div>
-          <div>
-            <strong>Análise e Desenvolvimento de Sistemas</strong>
-            <span class="badge">Em andamento</span>
-            <p>Centro Universitário Internacional UNINTER</p>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Cursos complementares -->
-      <h3 class="sub-titulo">Cursos e Certificações</h3>
-      <div class="card-lista">
-
-        <div class="card">
-          <div class="card-icon">📜</div>
-          <div>
-            <strong>DP-600 – Microsoft Fabric Analytics Engineer</strong>
-            <span class="badge">Em andamento</span>
-            <p>Certificação oficial Microsoft focada em engenharia de dados com Fabric.</p>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-icon">📊</div>
-          <div>
-            <strong>BI &amp; Visualização</strong>
-            <p>Power BI, Microsoft Fabric, RLS estático e dinâmico, Power BI Service, Gateways de dados.</p>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-icon">⚙️</div>
-          <div>
-            <strong>Engenharia de Dados</strong>
-            <p>Python, PySpark, SQL, Apache Airflow — pipelines, arquitetura medalhão e processamento em larga escala.</p>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-icon">☁️</div>
-          <div>
-            <strong>Cloud &amp; Automação</strong>
-            <p>Azure, Power Apps, Power Automate, MongoDB — integração de ambientes e soluções low-code.</p>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Idiomas -->
-      <h3 class="sub-titulo">Idiomas</h3>
-      <div class="card-lista">
-        <div class="card">
-          <div class="card-icon">🇧🇷</div>
-          <div><strong>Português</strong> — Nativo</div>
-        </div>
-        <div class="card">
-          <div class="card-icon">🇺🇸</div>
-          <div><strong>Inglês</strong> — Intermediário (leitura técnica avançada)</div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- =============================================
-       SEÇÃO 3 – PORTFÓLIO
-       ============================================= -->
-  <section id="portfolio" class="secao">
-    <div class="container">
-      <h2 class="secao-titulo">Portfólio</h2>
-      <p class="secao-desc">Projetos que desenvolvi e estão disponíveis no GitHub.</p>
-
-      <div class="projetos-grid">
-
-        <!-- Projeto 1 -->
-        <div class="projeto-card">
-          <div class="projeto-header">
-            <span class="projeto-icon">🌦️</span>
-            <h3>VR Climate Analytics</h3>
-          </div>
-          <p>
-            Pipeline de análise climática para Volta Redonda usando a API Open-Meteo.
-            Construí a arquitetura medalhão inteira no Microsoft Fabric da ingestão
-            bruta no Bronze até os dados prontos para consumo no Gold, tudo via PySpark.
-          </p>
-          <div class="projeto-tags">
-            <span class="tag">Python</span>
-            <span class="tag">PySpark</span>
-            <span class="tag">Microsoft Fabric</span>
-          </div>
-          <a href="https://github.com/FranciscoPNeto/VR_climate_analytics"
-             target="_blank" class="btn-projeto">
-            Ver no GitHub →
-          </a>
-        </div>
-
-        <!-- Projeto 2 -->
-        <div class="projeto-card">
-          <div class="projeto-header">
-            <span class="projeto-icon">🛒</span>
-            <h3>Brazilian E-Commerce</h3>
-          </div>
-          <p>
-            Pipeline de dados usando o dataset público da Olist. O foco foi
-            entender o ciclo completo: ingestão, transformação e análise dos dados
-            de pedidos, produtos e clientes de um e-commerce real.
-          </p>
-          <div class="projeto-tags">
-            <span class="tag">Python</span>
-            <span class="tag">Pandas</span>
-            <span class="tag">SQL</span>
-          </div>
-          <a href="https://github.com/FranciscoPNeto/brazilian-ecommerce"
-             target="_blank" class="btn-projeto">
-            Ver no GitHub →
-          </a>
-        </div>
-
-        <!-- Projeto 3 -->
-        <div class="projeto-card">
-          <div class="projeto-header">
-            <span class="projeto-icon">📡</span>
-            <h3>Data Collect</h3>
-          </div>
-          <p>
-            Experimentos com coleta de dados de fontes diversas — APIs públicas
-            e outras origens. Usei para testar abordagens de ingestão antes de
-            aplicar em projetos maiores.
-          </p>
-          <div class="projeto-tags">
-            <span class="tag">Python</span>
-            <span class="tag">APIs</span>
-          </div>
-          <a href="https://github.com/FranciscoPNeto/data-collect"
-             target="_blank" class="btn-projeto">
-            Ver no GitHub →
-          </a>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- =============================================
-       SEÇÃO 4 – CONTATO
-       ============================================= -->
-  <section id="contato" class="secao secao-alt">
-    <div class="container">
-      <h2 class="secao-titulo">Contato</h2>
-      <p class="secao-desc">Quer trocar uma ideia sobre dados, projetos ou oportunidades? Me manda uma mensagem.</p>
-
-      <!-- Formulário com validação em JavaScript -->
-      <form class="form-contato" id="formContato" novalidate>
-
-        <!-- Campo Nome -->
-        <div class="form-grupo">
-          <label for="nome">Nome <span class="obrigatorio">*</span></label>
-          <input type="text" id="nome" name="nome"
-                 placeholder="Seu nome completo" autocomplete="name" />
-          <!-- Mensagem de erro exibida pelo JS -->
-          <span class="erro" id="erroNome"></span>
-        </div>
-
-        <!-- Campo E-mail -->
-        <div class="form-grupo">
-          <label for="email">E-mail <span class="obrigatorio">*</span></label>
-          <input type="email" id="email" name="email"
-                 placeholder="seu@email.com" autocomplete="email" />
-          <span class="erro" id="erroEmail"></span>
-        </div>
-
-        <!-- Campo Mensagem -->
-        <div class="form-grupo">
-          <label for="mensagem">Mensagem <span class="obrigatorio">*</span></label>
-          <textarea id="mensagem" name="mensagem" rows="5"
-                    placeholder="Escreva sua mensagem aqui..."></textarea>
-          <span class="erro" id="erroMensagem"></span>
-        </div>
-
-        <button type="submit" class="btn-enviar">Enviar Mensagem</button>
-
-        <!-- Mensagem de sucesso (ocultada até o JS exibi-la) -->
-        <div class="msg-sucesso" id="msgSucesso" role="alert">
-          ✅ Mensagem enviada com sucesso! Em breve entrarei em contato.
-        </div>
-
-      </form>
-    </div>
-  </section>
-
-  <!-- Rodapé simples -->
-  <footer class="rodape">
-    <p>© 2026 Francisco Neto · ADS – UNINTER · Volta Redonda, RJ</p>
-  </footer>
-
-  <!-- Script externo (obrigatório Vanilla JS) -->
-  <script src="js/script.js"></script>
-
-</body>
-</html>
+<a class="skip" href="#principal">Ir para o conteúdo</a>
+<header class="navbar"><div class="nav-container">
+<a class="brand" href="#sobre"><span class="brand-mark">FN<span>.</span></span><span>Francisco Neto<small>DATA & ANALYTICS</small></span></a>
+<button class="hamburger" id="btnHamburger" aria-label="Abrir menu" aria-controls="navLinks" aria-expanded="false">☰</button>
+<nav id="navLinks" aria-label="Navegação principal"><a href="#sobre">Sobre</a><a href="#stack">Stack</a><a href="#portfolio">Projetos</a><a href="#insights">Insights</a><a href="#formacao">Formação</a><a href="#contato">Contato</a></nav>
+<button class="theme" id="btnTema" type="button" aria-label="Alternar tema" title="Alternar tema">☀</button>
+</div></header>
+<main id="principal">
+<section id="sobre" class="hero shell">
+<div class="hero-copy"><div class="eyebrow"><span class="status-dot"></span> DATA ENGINEERING / ANALYTICS / BI</div>
+<p class="intro">Olá, eu sou Francisco Neto.</p>
+<h1>Dados que conectam.<br><span class="gradient-text">Soluções que transformam.</span></h1>
+<p class="lead">Atuo com Business Intelligence no ecossistema Microsoft e direciono minha carreira para Engenharia de Dados. Exploro pipelines, integração de fontes, modelagem e plataformas analíticas, conectando desafios de negócio à tecnologia.</p>
+<div class="actions"><a class="button primary" href="#portfolio">Explorar projetos <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://github.com/FranciscoPNeto" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+<div class="meta"><span>RJ, Brasil</span><span>ADS · UNINTER</span><span>Microsoft Fabric & Power BI</span></div>
+</div>
+<div class="hero-panel">
+<div class="panel-top"><span><i></i><i></i><i></i></span><span>profile / data.engineering</span></div>
+<div class="profile"><img src="assets/perfil.jpg" alt="Francisco Neto" width="112" height="112"><div><span class="kicker">HELLO, WORLD</span><h2>Francisco Neto</h2><p>Data & Analytics</p></div></div>
+<div class="code-lines"><div><span>01</span> <em>source</em> = <b>["APIs", "SQL", "files"]</b></div><div><span>02</span> <em>process</em> = <b>["ingest", "transform"]</b></div><div><span>03</span> <em>deliver</em> = <b>"business_insights"</b></div></div>
+<div class="pipeline" aria-label="Fluxo de dados conceitual"><div><span>01</span>Ingest</div><i>→</i><div><span>02</span>Transform</div><i>→</i><div><span>03</span>Analyze</div></div>
+</div>
+</section>
+<section class="metrics shell" aria-label="Números do portfólio"><div><strong>99,4 mil</strong><span>Pedidos no dataset Olist</span></div><div><strong>8</strong><span>Tabelas relacionais no projeto</span></div><div><strong>4</strong><span>Fontes exploradas em Data Collect</span></div><div><strong>6</strong><span>Projetos e estudos em destaque</span></div></section>
+<section id="stack" class="shell section"><div class="section-head"><div><p class="kicker">01 / TOOLKIT</p><h2>Minha stack de dados</h2></div><p>Ferramentas de atuação e tecnologias que estou aprofundando.</p></div>
+<div class="stack-grid">
+<article class="stack-card"><div class="tech-icon blue">Py</div><h3>Engenharia de Dados</h3><p>Ingestão de arquivos, APIs, ETL, transformação e persistência.</p><div class="tags"><span>Python</span><span>pandas</span><span>REST APIs</span><span>Parquet</span></div></article>
+<article class="stack-card"><div class="tech-icon teal">SQL</div><h3>Bancos & Analytics</h3><p>Consultas relacionais, agregações, modelagem e exploração analítica.</p><div class="tags"><span>SQL</span><span>SQLite</span><span>MySQL</span><span>CTEs</span></div></article>
+<article class="stack-card"><div class="tech-icon gold">BI</div><h3>Microsoft Data Platform</h3><p>Modelos semânticos, segurança RLS, relatórios e integração de ambientes.</p><div class="tags"><span>Microsoft Fabric</span><span>Power BI</span><span>DAX</span><span>TMDL</span><span>Azure</span></div></article>
+<article class="stack-card learning"><div class="tech-icon violet">✳</div><span class="state">Em desenvolvimento</span><h3>Big Data & Orquestração</h3><p>Estudos de processamento distribuído, arquitetura medalhão e automação de pipelines.</p><div class="tags"><span>Apache Spark</span><span>PySpark</span><span>Apache Airflow</span><span>Lakehouse</span></div></article>
+</div></section>
+<section id="portfolio" class="shell section"><div class="section-head"><div><p class="kicker">02 / SELECTED WORK</p><h2>Projetos selecionados</h2></div><p>Do dado bruto à análise, com diferentes desafios de integração, BI e aprendizado.</p></div>
+<div class="filters" role="group" aria-label="Filtrar projetos"><button class="filter active" data-filter="all" aria-pressed="true">Todos</button><button class="filter" data-filter="engineering" aria-pressed="false">Engenharia</button><button class="filter" data-filter="analytics" aria-pressed="false">Analytics & BI</button><button class="filter" data-filter="study" aria-pressed="false">Estudos</button></div>
+<p id="filterStatus" class="sr-only" aria-live="polite">6 projetos exibidos</p>
+<div class="project-grid">
+<article class="project featured" data-category="engineering analytics"><div class="project-art art-blue"><span class="art-label">DATA ENGINEERING / 01</span><div class="art-flow"><span>CSV</span><i>→</i><span>ETL</span><i>→</i><span>SQL</span></div><span class="art-foot">KAGGLE · OLIST · RELATIONAL DATA</span></div><div class="project-body"><span class="state done">Projeto prático</span><h3>Brazilian E-Commerce</h3><p>Ingestão de dados públicos da Olist, carga em SQLite, rotina de migração para MySQL e análises de pedidos, logística e avaliações.</p><div class="project-stat"><strong>99.441</strong><span>pedidos registrados</span></div><div class="tags"><span>Python</span><span>SQL</span><span>SQLite</span><span>MySQL</span></div><div class="project-links"><a href="https://github.com/FranciscoPNeto/brazilian-ecommerce">Repositório ↗</a><a href="#insights">Ver insights ↓</a></div></div></article>
+<article class="project featured" data-category="analytics engineering"><div class="project-art art-teal"><span class="art-label">SELF-SERVICE BI / 02</span><div class="mini-dashboard" aria-hidden="true"><div><b>Semantic models</b><span>KPIs / Reports</span></div><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i></div><div class="mini-ring"></div></div><span class="art-foot">FABRIC · TMDL · PBIR</span></div><div class="project-body"><span class="state done">Prova de conceito</span><h3>Fabric Executive Studio</h3><p>Proposta de BI self-service com canvas multipágina, modelos semânticos, templates reutilizáveis e integração de metadados do Fabric.</p><div class="project-stat"><strong>6</strong><span>tipos de visual documentados</span></div><div class="tags"><span>Microsoft Fabric</span><span>Python</span><span>JavaScript</span><span>TMDL</span></div><div class="project-links"><a href="https://github.com/FranciscoPNeto/poc-self-service-bi">Repositório ↗</a><a href="https://github.com/FranciscoPNeto/poc-self-service-bi/blob/main/DOCUMENTATION.md">Arquitetura ↗</a></div></div></article>
+<article class="project" data-category="engineering study"><div class="project-body"><span class="project-number">03 / INGESTION</span><span class="state done">Estudos práticos</span><h3>Data Collect</h3><p>Experimentos com quatro fontes de dados, APIs públicas e web scraping, com armazenamento em SQLite, JSON, CSV e Parquet.</p><div class="tags"><span>Python</span><span>APIs</span><span>Beautiful Soup</span><span>Parquet</span></div><div class="project-links"><a href="https://github.com/FranciscoPNeto/data-collect2">Repositório ↗</a></div></div></article>
+<article class="project" data-category="analytics study"><div class="project-body"><span class="project-number">04 / SQL</span><span class="state done">Estudos práticos</span><h3>SQL Study</h3><p>Exercícios de consultas, agregações, joins, subqueries, CTEs e funções de janela, organizados em uma trilha de aprendizado.</p><div class="tags"><span>SQL</span><span>SQLite</span><span>Window functions</span></div><div class="project-links"><a href="https://github.com/FranciscoPNeto/sql_study">Repositório ↗</a></div></div></article>
+<article class="project" data-category="engineering study"><div class="project-body"><span class="project-number">05 / PIPELINES</span><span class="state">Em desenvolvimento</span><h3>Data Pipeline / OOP</h3><p>Exploração inicial de arquivos JSON e CSV, com evolução planejada para componentes modulares de ingestão, validação e transformação.</p><div class="tags"><span>Python</span><span>Jupyter</span><span>OOP (objetivo)</span></div><div class="project-links"><a href="https://github.com/FranciscoPNeto/pipeline-oop-py">Repositório ↗</a></div></div></article>
+<article class="project" data-category="engineering analytics study"><div class="project-body"><span class="project-number">06 / CLIMATE</span><span class="state">Planejamento</span><h3>VR Climate Analytics</h3><p>Proposta de pipeline de dados climáticos de Volta Redonda, com foco em séries temporais, qualidade e arquitetura medalhão. Código ainda não publicado.</p><div class="tags"><span>Python</span><span>Open-Meteo (proposta)</span><span>Fabric (proposta)</span></div><div class="project-links"><a href="https://github.com/FranciscoPNeto/VR_climate_analytics">Roadmap ↗</a></div></div></article>
+</div></section>
+<section id="insights" class="shell section"><div class="section-head"><div><p class="kicker">03 / DATA STORIES</p><h2>Insights que os dados revelam</h2></div><p>Resultados extraídos das saídas registradas no notebook analítico do projeto Olist.</p></div>
+<div class="insight-grid">
+<article class="insight"><span class="kicker">VOLUME DE PEDIDOS</span><strong class="big">7.544</strong><h3>Pico em novembro de 2017</h3><p>Maior volume mensal observado no notebook. A série sugere um período relevante para investigar sazonalidade e demanda.</p><div class="chart bars" role="img" aria-label="Pedidos de setembro a dezembro de 2017: 4285, 4631, 7544 e 5673; janeiro de 2018: 7269"><div><i style="--h:57%"></i><small>Set/17</small><b>4.285</b></div><div><i style="--h:61%"></i><small>Out/17</small><b>4.631</b></div><div class="highlight"><i style="--h:100%"></i><small>Nov/17</small><b>7.544</b></div><div><i style="--h:75%"></i><small>Dez/17</small><b>5.673</b></div><div><i style="--h:96%"></i><small>Jan/18</small><b>7.269</b></div></div></article>
+<article class="insight"><span class="kicker">EXPERIÊNCIA DO CLIENTE</span><strong class="big">~2×</strong><h3>Prazo de entrega e avaliação</h3><p>Pedidos associados à nota 1 tiveram tempo médio de entrega de 21,3 dias, ante 10,7 dias na nota 5. Associação observada, não prova de causalidade.</p><div class="chart horizontal" aria-label="Tempo médio em dias por nota"><div><span>Nota 1</span><i style="--w:100%"></i><b>21,3d</b></div><div><span>Nota 2</span><i style="--w:78%"></i><b>16,7d</b></div><div><span>Nota 3</span><i style="--w:67%"></i><b>14,3d</b></div><div><span>Nota 4</span><i style="--w:58%"></i><b>12,3d</b></div><div><span>Nota 5</span><i style="--w:50%"></i><b>10,7d</b></div></div></article>
+<article class="insight"><span class="kicker">MIX DE PRODUTOS</span><strong class="big">11.115</strong><h3>Cama, mesa e banho lidera</h3><p>Categoria com mais registros de itens vendidos na consulta do notebook. O ranking mede linhas de itens, não receita.</p><div class="chart horizontal"><div><span>Cama / banho</span><i style="--w:100%"></i><b>11.115</b></div><div><span>Saúde / beleza</span><i style="--w:87%"></i><b>9.670</b></div><div><span>Esporte / lazer</span><i style="--w:78%"></i><b>8.641</b></div></div></article>
+<article class="insight"><span class="kicker">LOGÍSTICA</span><strong class="big">2.387</strong><h3>Atrasos em São Paulo</h3><p>SP lidera a contagem absoluta de entregas atrasadas, seguido do RJ. Para comparar desempenho entre estados, o próximo passo seria calcular a taxa de atraso por volume de pedidos.</p><div class="chart horizontal"><div><span>SP</span><i style="--w:100%"></i><b>2.387</b></div><div><span>RJ</span><i style="--w:70%"></i><b>1.664</b></div><div><span>MG</span><i style="--w:27%"></i><b>638</b></div></div></article>
+</div>
+<p class="source">Fonte: <a href="https://github.com/FranciscoPNeto/brazilian-ecommerce/blob/main/sql/analytics.ipynb">notebook SQL Analytics ↗</a> · Dataset público Olist. Números históricos, não indicadores em tempo real.</p>
+</section>
+<section id="formacao" class="shell section"><div class="section-head"><div><p class="kicker">04 / CONTINUOUS LEARNING</p><h2>Formação & desenvolvimento</h2></div><p>Aprendizado contínuo e aprofundamento técnico em dados.</p></div><div class="education"><article><span class="state">Em andamento</span><h3>Análise e Desenvolvimento de Sistemas</h3><p>Centro Universitário Internacional UNINTER</p></article><article><span class="state">Em preparação</span><h3>DP-600 · Microsoft Fabric Analytics Engineer</h3><p>Modelos semânticos, soluções analíticas e ecossistema Fabric.</p></article><article><span class="state">Estudos contínuos</span><h3>Engenharia de Dados & Cloud</h3><p>Python, SQL, Spark, orquestração, Azure, Power Apps, Power Automate e MongoDB.</p></article><article><h3>Idiomas</h3><p>Português nativo · Inglês em desenvolvimento.</p></article></div></section>
+<section id="contato" class="shell section"><div class="contact"><div><p class="kicker">05 / LET'S CONNECT</p><h2>Vamos conversar sobre dados?</h2><p>Aberto a conexões profissionais, troca de conhecimento e oportunidades na área de dados.</p><a class="button primary" href="https://github.com/FranciscoPNeto" target="_blank" rel="noopener noreferrer">Meu GitHub ↗</a></div><form id="formContato"><p>Prepare uma mensagem para copiar e enviar pelo seu canal de contato preferido.</p><label for="nome">Nome</label><input id="nome" name="nome" autocomplete="name" required placeholder="Seu nome"><label for="email">E-mail</label><input type="email" id="email" name="email" autocomplete="email" required placeholder="voce@exemplo.com"><label for="mensagem">Mensagem</label><textarea id="mensagem" name="mensagem" required rows="3" placeholder="Vamos conversar sobre..."></textarea><button type="submit" class="button secondary">Copiar mensagem</button><p class="form-status" id="msgSucesso" role="status"></p></form></div></section>
+</main><footer class="shell footer"><span>© 2026 Francisco Neto · Data & Analytics</span><a href="#sobre">Voltar ao topo ↑</a></footer>
+</body></html>
