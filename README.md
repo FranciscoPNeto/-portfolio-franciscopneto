@@ -43,6 +43,28 @@ Resultados das saídas registradas no [notebook analítico](https://github.com/F
 
 **Em estudo e aprofundamento:** ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) PySpark · Apache Airflow · Lakehouse · Arquitetura medalhão.
 
+## Formação e cursos selecionados
+
+- Análise e Desenvolvimento de Sistemas, UNINTER (cursando).
+- Google Data Analytics Professional Certificate, Google/Coursera (concluído).
+
+| Curso concluído | Plataforma | Comprovante |
+| --- | --- | --- |
+| Engenharia de Dados: Arquiteturas de Dados Modernas - DW, Data Lake e Lakehouse | Alura | [Certificado](https://cursos.alura.com.br/certificate/23481f69-7135-4da4-a022-b15a226ac8d8) |
+| Pipeline de dados: combinando Python e orientação a objeto | Alura | [Certificado](https://cursos.alura.com.br/certificate/8c9dbb12-ff3f-493e-9fac-ca3ac145079e) |
+| Compreensão da arquitetura e dos serviços do Microsoft Azure | DataCamp | [Certificado](https://www.datacamp.com/statement-of-accomplishment/badge/course/0bb475be1a4b07cf4bcdc9d15967a9bf4027ed1b.png) |
+| Entendendo o gerenciamento e a governança do Microsoft Azure | DataCamp | [Certificado](https://www.datacamp.com/statement-of-accomplishment/badge/course/7d2d107f1b0d82fa35c93cfbb8dbc943d3c0d8c9.png) |
+| SQLite online: conhecendo instruções SQL | Alura | [Certificado](https://cursos.alura.com.br/certificate/0a9daf59-9bc1-4dd2-b3ff-08ce5fa8a677) |
+| Power BI Desktop: realizando ETL no Power Query | Alura | [Certificado](https://cursos.alura.com.br/certificate/9596f45a-8f60-4524-b8b2-64aac4c8b556) |
+| Python para Dados: trabalhando com funções, estruturas de dados e exceções | Alura | [Certificado](https://cursos.alura.com.br/certificate/b75ed321-917f-40c8-b767-712cf640dc1a) |
+| Entendendo Data Engineering | DataCamp | [Certificado](https://www.datacamp.com/statement-of-accomplishment/badge/course/9bd01e90ef461484f45811965dc55970626f22c8.png) |
+| Estatística com Python: frequências e medidas | Alura | [Certificado](https://cursos.alura.com.br/certificate/8f7c1607-73aa-4e06-b42d-2b949f9d852a) |
+| Power BI 2026: do básico ao avançado | Udemy | Curso concluído |
+
+**Idiomas:** Português nativo; Inglês intermediário.
+
+Os comprovantes de Alura e DataCamp são certificados de conclusão de cursos, não certificações oficiais Microsoft. Spark permanece como tecnologia em estudo.
+
 ## Site do portfólio
 
 Interface responsiva em HTML, CSS e JavaScript puros, com tema claro/escuro persistente, gradientes, filtro de projetos, gráficos CSS e resultados documentados. O formulário prepara e copia uma mensagem; não há backend de envio.
